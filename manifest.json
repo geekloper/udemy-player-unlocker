@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Udemy Player Unlocker",
+  "version": "1.0",
+  "description": "Re-enables progress bar and forward buttons on restricted Udemy courses.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["*://*.udemy.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
